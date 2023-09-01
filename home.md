@@ -1,4 +1,6 @@
+Resultado.
+
+![image](https://github.com/Yuxibelpololeon/Molino-de-Viento/assets/102182072/923c9169-dfad-409a-ad89-193acf18f8a4)
 
 
-![image](https://github.com/Yuxibelpololeon/Molino-de-Viento/assets/102182072/e8a18fb6-bab0-4044-b3f4-2500c16d1481)
 
