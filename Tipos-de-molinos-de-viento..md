@@ -1,0 +1,1 @@
+**Bombeador de agua.** En estos el nombre común de “molino de viento” proviene de su empleo original como molino para moler granos, que se aplicó por extensión a los mecanismos similares para bombeo de agua y demás usos.
