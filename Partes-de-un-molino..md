@@ -16,8 +16,7 @@ Acoplamiento: Es un eje de baja velocidad que pasa el movimiento del molino haci
 Multiplicador: Es la pieza que aumenta la velocidad de giro del eje (la multiplica, como su nombre lo indica).
 
 
-![image](https://github.com/Yuxibelpololeon/Molino-de-Viento/assets/102182072/1b40b9b9-3c81-4872-bd80-770e0223ab41)
-
-
-
 Eje Motriz: Hace rotar el generador a alta velocidad.
+
+
+![image](https://github.com/Yuxibelpololeon/Molino-de-Viento/assets/102182072/4bb071ba-f0c3-4f64-91cf-f4196fd687ee)
